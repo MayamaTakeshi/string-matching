@@ -26,11 +26,5 @@
   "homepage": "https://github.com/MayamaTakeshi/string-matching#readme",
   "devDependencies": {
     "jest": "^27.4.3"
-  },
-  "dependencies": {
-    "merge": "^2.1.1",
-    "node-notifier": "^10.0.0",
-    "set-value": ">=4.0.1",
-    "tmpl": "^1.0.5"
   }
 }
